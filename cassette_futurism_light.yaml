@@ -1,0 +1,29 @@
+# Cassette Futurism — Beige Terminal (Light)
+# Analog Dream aesthetic: vintage beige workstation, retro rainbow accents
+# Ported from https://github.com/taotao7/cassette-futurism
+
+name: "Cassette Futurism: Beige Terminal"
+accent: '#d65d0e'
+cursor: '#458588'
+background: '#f5f0e8'
+foreground: '#2d2a27'
+details: lighter
+terminal_colors:
+  normal:
+    black: '#ede8e0'
+    red: '#9d0006'
+    green: '#79740e'
+    yellow: '#d65d0e'
+    blue: '#076678'
+    magenta: '#b16286'
+    cyan: '#458588'
+    white: '#2d2a27'
+  bright:
+    black: '#928374'
+    red: '#9d0006'
+    green: '#79740e'
+    yellow: '#d65d0e'
+    blue: '#076678'
+    magenta: '#b16286'
+    cyan: '#458588'
+    white: '#2d2a27'

@@ -1,0 +1,29 @@
+# Cassette Futurism — Magnetic Night (Dark)
+# Analog Dream aesthetic: CRT monitors, NASA consoles, vintage tech
+# Ported from https://github.com/taotao7/cassette-futurism
+
+name: "Cassette Futurism: Magnetic Night"
+accent: '#ffb86c'
+cursor: '#50fa7b'
+background: '#1a1d21'
+foreground: '#d4d4d4'
+details: darker
+terminal_colors:
+  normal:
+    black: '#1f2327'
+    red: '#ff5555'
+    green: '#50fa7b'
+    yellow: '#ffb86c'
+    blue: '#8be9fd'
+    magenta: '#bd93f9'
+    cyan: '#8be9fd'
+    white: '#d4d4d4'
+  bright:
+    black: '#6272a4'
+    red: '#ff5555'
+    green: '#50fa7b'
+    yellow: '#ffb86c'
+    blue: '#8be9fd'
+    magenta: '#bd93f9'
+    cyan: '#8be9fd'
+    white: '#d4d4d4'
